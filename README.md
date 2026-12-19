@@ -38,7 +38,7 @@ Monitoramento de CLPs Siemens S7 sem complicação:
 - **Android**: as variáveis da máquina direto no celular.
 - **Somente leitura**: o InduView nunca escreve no CLP.
 
-Atualizações oficiais: [induview-atualizacoes](https://github.com/herberttdias/induview-atualizacoes/releases)
+👉 **Conheça e baixe: [herberttdias.github.io/induview](https://herberttdias.github.io/induview/)**
 
 ---
 
