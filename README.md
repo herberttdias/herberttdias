@@ -10,6 +10,8 @@ operatrizes. Hoje também desenvolvo software para quem trabalha com
 automação.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Herbert%20Dias-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/herbert-dias-1891b7102)
+[![YouTube](https://img.shields.io/badge/YouTube-%40induview-FF0000?logo=youtube&logoColor=white)](https://www.youtube.com/@induview)
+[![InduView](https://img.shields.io/badge/InduView-vitrine-0EA5E9)](https://herberttdias.github.io/induview/)
 
 ---
 
@@ -46,7 +48,7 @@ Monitoramento de CLPs Siemens S7 sem complicação:
 
 | Período | Cargo | Empresa |
 |---|---|---|
-| 2021 – hoje | Especialista em eletrônica industrial | Conver (Converplast), Guarulhos |
+| 2021 – hoje | Especialista em eletrônica industrial | Indústria de plásticos, Guarulhos |
 | 2014 – 2021 | Eletricista de manutenção | Plásticos Alko |
 | 2011 – 2014 | Técnico em eletroeletrônica | Tutto Eletrônica |
 | 2008 – 2011 | Eletricista | Remo Plásticos |
