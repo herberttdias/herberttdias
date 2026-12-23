@@ -33,11 +33,11 @@ automação.
 
 ### 🚀 Projeto próprio: InduView
 
-Monitoramento de CLPs Siemens S7 sem complicação:
+Monitoramento de CLPs Siemens S7 e Allen-Bradley sem complicação:
 
 - **Windows** (do 7 ao 11): leitura em tempo real, gráficos, alarmes, histórico
   e relatórios em PDF e Excel.
-- **Android**: as variáveis da máquina direto no celular.
+- **Android**: as variáveis dos CLPs Siemens S7 direto no celular.
 - **Somente leitura**: o InduView nunca escreve no CLP.
 
 👉 **Conheça e baixe: [herberttdias.github.io/induview](https://herberttdias.github.io/induview/)**
