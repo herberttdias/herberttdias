@@ -11,6 +11,8 @@ automação.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Herbert%20Dias-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/herbert-dias-1891b7102)
 [![YouTube](https://img.shields.io/badge/YouTube-%40induview-FF0000?logo=youtube&logoColor=white)](https://www.youtube.com/@induview)
+[![Instagram](https://img.shields.io/badge/Instagram-%40induview.oficial-E4405F?logo=instagram&logoColor=white)](https://www.instagram.com/induview.oficial/)
+[![Facebook](https://img.shields.io/badge/Facebook-InduView-1877F2?logo=facebook&logoColor=white)](https://www.facebook.com/profile.php?id=61598236742701)
 [![InduView](https://img.shields.io/badge/InduView-vitrine-0EA5E9)](https://herberttdias.github.io/induview/)
 
 ---
